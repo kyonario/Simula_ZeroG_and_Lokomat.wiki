@@ -27,13 +27,13 @@ modo dinâmico de 68 kg.
 exoesqueleto, acoplando-os na região da cintura pélvica do paciente, de
 acordo com as medições coletadas.
 
-10.Do mesmo modo, proceda com o ajuste do dispositivo nos membros
+10. Do mesmo modo, proceda com o ajuste do dispositivo nos membros
 inferiores, um em cada coxa e dois em cada pé
 
 11. Se o procedimento de acoplamento do paciente a órtese foi realizado
 então prossiga com o passo seguinte.
 
-12.Desça o paciente com ZeroG ® conforme seus pés toque no solo
+12. Desça o paciente com ZeroG ® conforme seus pés toque no solo
 (Esteira)
 
 13. Ligue o equipamento da Lokomat ®
@@ -41,7 +41,7 @@ então prossiga com o passo seguinte.
 14. Se o equipamento da Lokomat ® estiver ligado passe para próxima
 etapa.
 
-15.No software da órtese Lokomat ® iremos definir o padrão da marcha do
+15. No software da órtese Lokomat ® iremos definir o padrão da marcha do
 paciente de acordo com o objetivo terapêutico. (Sistema possui padrões
 pré-definidos)
 
@@ -56,15 +56,15 @@ sincronizada com a velocidade da esteira e também com a velocidade
 das pernas do paciente, pois a diferença das pernas têm um impacto na
 cadência do paciente.
 
-17.Se a velocidade informada da órtese estiver dentro do limite de
+17. Se a velocidade informada da órtese estiver dentro do limite de
 velocidade que paciente pode caminhar, prossiga para a etapa seguinte.
 
-18.Acende um sinal luminoso que fica em uma das barras comunicado ao
+18. Acende um sinal luminoso que fica em uma das barras comunicado ao
 paciente que irá iniciar o processo de treino da marcha.
 
-19.A esteira é acionada na velocidade calculada
+19. A esteira é acionada na velocidade calculada
 
 20. A órtese Lokomat ® inicia o movimento de caminhada do paciente na
 velocidade calculada.
 
-21.Inicie o processo de treinamento de marcha do paciente
+21. Inicie o processo de treinamento de marcha do paciente
